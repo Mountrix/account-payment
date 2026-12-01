@@ -17,13 +17,11 @@ This module is the foundation for managing Argentine withholdings — install `l
 
 ## Dependencies
 
-| Module | Purpose |
-|--------|---------|
-| `account` | Odoo core accounting |
-| `l10n_latam_invoice_document` | LATAM invoice documents |
-| `account_internal_transfer` | Internal transfer support |
-| `l10n_latam_check` | Check management |
-| `account_ux` | Provides `reconcile_on_company_currency` on `res.company` |
+- `account` — Odoo core accounting
+- `l10n_latam_invoice_document` — LATAM invoice documents
+- `account_internal_transfer` — Internal transfer support
+- `l10n_latam_check` — Check management
+- `account_ux` — Provides `reconcile_on_company_currency` on `res.company`
 
 For Argentine withholdings: install `l10n_ar_withholding` + `l10n_ar_tax`.
 
